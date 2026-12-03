@@ -1,12 +1,12 @@
 %TF.GenerationSoftware,KiCad,Pcbnew,10.0.7*%
-%TF.CreationDate,2026-11-19T11:03:35-08:00*%
+%TF.CreationDate,2026-11-30T22:21:22-08:00*%
 %TF.ProjectId,SnowHUD_Wireless,536e6f77-4855-4445-9f57-6972656c6573,W0.1*%
 %TF.SameCoordinates,Original*%
 %TF.FileFunction,Soldermask,Top*%
 %TF.FilePolarity,Negative*%
 %FSLAX46Y46*%
 G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
-G04 Created by KiCad (PCBNEW 10.0.7) date 2026-11-19 11:03:35*
+G04 Created by KiCad (PCBNEW 10.0.7) date 2026-11-30 22:21:22*
 %MOMM*%
 %LPD*%
 G01*
